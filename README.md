@@ -3,9 +3,11 @@
 **For every field $\mathbb F$ and every constant $\Delta > 1$ there is $\gamma_\Delta > 0$ such that, for all large $n$ and all $m$ with $n < m \le \Delta n$, every polynomial calculus resolution (PCR) refutation of the standard 3-CNF version $\mathrm{EPHP}^m_n$ of the pigeonhole principle (the extended version of [FLNRT15, Definition 4.2]) over $\mathbb F$ has a configuration with at least $\gamma_\Delta n$ distinct monomials. This is a short consequence of known theorems via a restriction; we make no claim of priority. The proofs are on paper only.**
 
 [![verify](https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space/actions/workflows/verify.yml/badge.svg)](https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24971990.svg)](https://doi.org/10.5281/zenodo.24971990)
 
 **Author:** Yuki Obuchi  
 **First published:** 2026-12-08  
+**DOI:** [10.5281/zenodo.24971990](https://doi.org/10.5281/zenodo.24971990) (all versions)  
 **Status:** research note (not peer-reviewed). There is no Lean formalization; the proofs are on paper only. Developed with AI assistance and checked by AI models of two families; no human expert has reviewed the proofs.
 
 ## Setting
@@ -86,7 +88,7 @@ python3 verify.py --deep   # larger n and more random instances
 
 Use GitHub's "Cite this repository" button, or see [CITATION.cff](CITATION.cff).
 
-> Yuki Obuchi. *A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles.* Research note, 2026. https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space
+> Yuki Obuchi. *A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles.* Research note, 2026. Zenodo. https://doi.org/10.5281/zenodo.24971990. https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space
 
 ## Acknowledgments
 

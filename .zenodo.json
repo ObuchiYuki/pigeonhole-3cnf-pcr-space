@@ -41,5 +41,5 @@
     "M. Lauria, M. Mikša, J. Nordström, M. Vinyals. A simplified proof for the monomial space complexity of random 4-CNF formulas in polynomial calculus. Manuscript, 2025",
     "J. Nordström. On the interplay between proof complexity and SAT solving. ACM SIGLOG News 2(3) (2015)"
   ],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
