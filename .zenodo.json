@@ -1,0 +1,45 @@
+{
+  "title": "A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>For every field F and every constant &Delta; &gt; 1 there is &gamma;<sub>&Delta;</sub> &gt; 0 such that, for all large n and all m with n &lt; m &le; &Delta;n, every polynomial calculus resolution (PCR) refutation of the standard 3-CNF version EPHP<sup>m</sup><sub>n</sub> of the pigeonhole principle (the extended version of Filmus, Lauria, Nordstr&ouml;m, Ron-Zewi and Thapen, Definition 4.2) over F has a configuration with at least &gamma;<sub>&Delta;</sub>n distinct monomials; the same holds for two other written forms of the 3-CNF conversion. This is a short consequence of known theorems via a restriction: keeping two or three holes per pigeon, the extension variables can be replaced by constants and single literals, which maps PCR refutations to semantic refutations of a graph pigeonhole principle of left degree at most 3 without increasing monomial space, and the method of Bonacina and Galesi with the Hall-type lemma of Bennett, Bonacina, Galesi, Huynh, Molloy and Wollan gives a linear bound for suitable bounded-degree expanders. We make no claim of priority. The constant is extremely small, and nothing is claimed for m/n &rarr; &infin;, for the functional pigeonhole principle, for ordering principles or for Tseitin formulas. Developed with AI assistance and checked by AI models of two families; the proofs are on paper only; not peer-reviewed.</p>",
+  "creators": [
+    {
+      "name": "Obuchi, Yuki"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "proof complexity",
+    "polynomial calculus",
+    "space complexity",
+    "pigeonhole principle",
+    "3-CNF",
+    "extension variables",
+    "expander graphs"
+  ],
+  "related_identifiers": [
+    {"identifier": "10.1137/120895950", "relation": "cites", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.1145/2699438", "relation": "cites", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.1016/j.ic.2017.06.003", "relation": "cites", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.1007/978-3-319-73453-8", "relation": "cites", "scheme": "doi", "resource_type": "publication-book"},
+    {"identifier": "10.4086/toc.2025.v021a004", "relation": "cites", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.4086/toc.2025.v021a006", "relation": "cites", "scheme": "doi", "resource_type": "publication-article"},
+    {"identifier": "10.3233/FAIA200990", "relation": "cites", "scheme": "doi", "resource_type": "publication-section"},
+    {"identifier": "https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space", "relation": "isSupplementedBy", "scheme": "url", "resource_type": "software"}
+  ],
+  "references": [
+    "M. Alekhnovich, E. Ben-Sasson, A. A. Razborov, A. Wigderson. Space complexity in propositional calculus. SIAM J. Comput. 31(4) (2002). doi:10.1137/S0097539700366735",
+    "P. Bennett, I. Bonacina, N. Galesi, T. Huynh, M. Molloy, P. Wollan. Space proof complexity for random 3-CNFs. Information and Computation 255 (2017). doi:10.1016/j.ic.2017.06.003",
+    "I. Bonacina, N. Galesi. A framework for space complexity in algebraic proof systems. J. ACM 62(3) (2015). doi:10.1145/2699438",
+    "S. Buss, J. Nordström. Proof complexity and SAT solving. Handbook of Satisfiability, 2nd ed., IOS Press, 2021. doi:10.3233/FAIA200990",
+    "I. Bonacina. Space in Weak Propositional Proof Systems. Springer, 2017. doi:10.1007/978-3-319-73453-8",
+    "Y. Filmus, M. Lauria, M. Mikša, J. Nordström, M. Vinyals. Towards an understanding of polynomial calculus: new separations and lower bounds. Theory of Computing 21 (2025). doi:10.4086/toc.2025.v021a004",
+    "Y. Filmus, M. Lauria, J. Nordström, N. Ron-Zewi, N. Thapen. Space complexity in polynomial calculus. SIAM J. Comput. 44(4) (2015). doi:10.1137/120895950",
+    "N. Galesi, L. A. Kołodziejczyk, N. Thapen. Polynomial calculus space and resolution width. Theory of Computing 21 (2025). doi:10.4086/toc.2025.v021a006",
+    "M. Lauria, M. Mikša, J. Nordström, M. Vinyals. A simplified proof for the monomial space complexity of random 4-CNF formulas in polynomial calculus. Manuscript, 2025",
+    "J. Nordström. On the interplay between proof complexity and SAT solving. ACM SIGLOG News 2(3) (2015)"
+  ],
+  "version": "1.0.0"
+}

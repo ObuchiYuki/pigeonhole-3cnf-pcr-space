@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles"
+abstract: >-
+  For every field F and every constant Delta > 1 there is gamma_Delta > 0
+  such that, for all large n and all m with n < m <= Delta n, every
+  polynomial calculus resolution (PCR) refutation of the standard 3-CNF
+  version EPHP^m_n of the pigeonhole principle (the extended version of
+  Filmus-Lauria-Nordstrom-Ron-Zewi-Thapen, Definition 4.2) over F has a
+  configuration with at least gamma_Delta n distinct monomials; the same
+  holds for two other written forms of the 3-CNF conversion. This is a short
+  consequence of known theorems via a restriction: keeping two or three holes
+  per pigeon, the extension variables can be replaced by constants and single
+  literals, which maps PCR refutations to semantic refutations of a graph
+  pigeonhole principle of left degree at most 3 without increasing monomial
+  space, and the method of Bonacina-Galesi and Bennett et al. gives a linear
+  bound for suitable bounded-degree expanders. No priority is claimed. The
+  constant is extremely small and nothing is claimed for m/n -> infinity.
+  Developed with AI assistance and checked by AI models of two families;
+  proofs on paper only; not peer-reviewed.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space"
+url: "https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - proof complexity
+  - polynomial calculus
+  - space complexity
+  - pigeonhole principle
+  - 3-CNF
+  - extension variables
+  - expander graphs

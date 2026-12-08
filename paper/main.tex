@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{newunicodechar}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\hypersetup{
+  pdftitle={A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles},
+  pdfauthor={Yuki Obuchi},
+  pdfsubject={Monomial space lower bounds for polynomial calculus resolution refutations of the 3-CNF pigeonhole principle},
+  pdfkeywords={proof complexity, polynomial calculus, space complexity, pigeonhole principle, 3-CNF, extension variables, expander graphs},
+  pdfcreator={LaTeX},
+}
+\title{A Linear Lower Bound on the PCR Monomial Space of the 3-CNF Pigeonhole Principle via Restriction to Graph Pigeonhole Principles}
+\author{Yuki Obuchi}
+\date{Research note, first published 2026-12-08\\ \small \url{https://github.com/ObuchiYuki/pigeonhole-3cnf-pcr-space}}
+\begin{document}
+\maketitle
+\sloppy
+\begin{abstract}
+Let $\mathrm{EPHP}^m_n$ be the 3-CNF formula obtained from the pigeonhole principle $\mathrm{PHP}^m_n$ by the standard conversion with extension variables (Filmus, Lauria, Nordström, Ron-Zewi and Thapen, Definition~4.2). Several sources list the monomial space of this formula in polynomial calculus resolution (PCR) as an open question, and the lower bound stated in the literature we have seen is of order $\sqrt n$. This note records the following statement: for every field $\mathbb F$ and every constant $\Delta>1$ there is a constant $\gamma_\Delta>0$ such that, for all sufficiently large $n$ and all $m$ with $n<m\le\Delta n$, every PCR refutation of $\mathrm{EPHP}^m_n$ over $\mathbb F$ has a configuration with at least $\gamma_\Delta n$ distinct monomials. The statement is a short consequence of known theorems via a restriction, and we make no claim of priority. The elementary part is a restriction lemma: if every pigeon keeps only two or three holes, the extension variables can be replaced by constants and single literals, and PCR refutations are mapped, without increasing the number of distinct monomials, to semantic refutations of the graph pigeonhole principle over the corresponding bipartite graph. The second part is a linear lower bound for that principle over bipartite expanders with left degree at most~3 and right degrees between two constants, obtained from the framework of Bonacina and Galesi and the Hall-type lemma of Bennett, Bonacina, Galesi, Huynh, Molloy and Wollan, along the lines of Bonacina's monograph. Nothing is claimed for $m/n\to\infty$, for the functional pigeonhole principle, for ordering principles, or for Tseitin formulas, and the constant $\gamma_\Delta$ is extremely small. The results were developed with AI assistance and checked by AI models of two families; the proofs are on paper only, and this note has not been peer-reviewed.
+\end{abstract}
+
+\input{body.tex}
+
+\section*{Verification}
+The proofs were checked by AI models of two families (adversarial checks by the same family as the derivers and a cross-family check by Gemini); the write-up had one referee-type check by each family, and a few small wording changes made after the cross-family check (integrality quantifiers, the floor form in Theorem~A, and $D=3K$) have not been checked again. No human expert has reviewed the proofs. There is no formalization; the proofs are on paper only. The script \texttt{verify.py} in the repository checks, for small parameters, the clause images of Lemma~2.1 and Remark~2.4 (all three forms of the conversion, $4\le n\le 14$), the non-increase of the number of distinct monomials, Remark~2.3 for $n=4$, Proposition~2 on random instances, the properties of the families $A_v$, and the arithmetic of Sections~3 and~4. It checks small instances and constants, not the theorems.
+
+\section*{Acknowledgments}
+The argument, the proofs, the write-up and the verifier were drafted and checked with the help of AI assistants: Claude by Anthropic (drafting, proof search, checks) and Gemini by Google (independent cross-family checks).
+
+\input{refs.tex}
+
+\vfill
+\noindent\small This note is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The accompanying code is MIT-licensed.
+\end{document}
